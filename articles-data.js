@@ -1,10 +1,11 @@
 const FIANCHETTO_ARTICLES = [
-  {
+ 
+{
   tag: 'International Chess Championship',
   title: 'First Internationally Rated Minieh Rapid Chess Championship | 2026',
   slug: 'first-internationally-rated-minieh-rapid-chess-championship-2026',
   date: 'December 28, 2026',
-  excerpt: 'The First Internationally Rated Minieh Rapid Chess Championship concluded successfully, bringing together 57 players from different regions in an exciting competition. The event celebrated outstanding performances across the overall, women’s, and age categories, highlighting the growing chess community and talent in Minieh.',
+  excerpt: 'The First Internationally Rated Minieh Rapid Chess Championship concluded successfully, bringing together 57 players from different regions in an exciting competition. The event celebrated outstanding performances across the overall, women’s, and age categories.',
   images: [
     'article34-1.jpg',
     'article34-2.jpg',
@@ -22,12 +23,13 @@ const FIANCHETTO_ARTICLES = [
     'article34-14.jpg'
   ],
   body: `
+    <h2>English Version</h2>
+
     <p>The <strong>First Internationally Rated Minieh Rapid Chess Championship</strong> concluded successfully on December 28, 2026, bringing together <strong>57 male and female players</strong> from various regions.</p>
 
-    <p>The championship took place in an atmosphere of outstanding competition, sportsmanship, and enthusiasm, supported by excellent organization and smooth tournament proceedings. Players of different ages and experience levels competed, making this event a memorable occasion for the local chess community.</p>
+    <p>The championship took place in an atmosphere of outstanding competition, sportsmanship, and enthusiasm, supported by excellent organization and smooth tournament proceedings.</p>
 
     <h3>Overall Rankings</h3>
-
     <ul>
       <li><strong>1st Place:</strong> Akram Khodr</li>
       <li><strong>2nd Place:</strong> Omar Fattfat</li>
@@ -35,7 +37,6 @@ const FIANCHETTO_ARTICLES = [
     </ul>
 
     <h3>Women's Category</h3>
-
     <ul>
       <li><strong>1st Place:</strong> Rama Hassoun</li>
       <li><strong>2nd Place:</strong> Qamar Al Assaad</li>
@@ -43,14 +44,12 @@ const FIANCHETTO_ARTICLES = [
     </ul>
 
     <h3>Special Awards</h3>
-
     <ul>
       <li><strong>Over 50 Category:</strong> Elias Khoury</li>
       <li><strong>Youngest Participant:</strong> Khaled Zreika (6 years old)</li>
     </ul>
 
     <h3>Age Categories</h3>
-
     <ul>
       <li><strong>Under 16:</strong> Jeremaya Fares</li>
       <li><strong>Under 14:</strong> Jayden Fares</li>
@@ -59,8 +58,7 @@ const FIANCHETTO_ARTICLES = [
     </ul>
 
     <h3>Celebrating Chess and Community</h3>
-
-    <p>The successful conclusion of this first internationally rated championship marks an important milestone for chess in Minieh. Bringing together 57 participants from different regions reflects the growing interest in the game and the importance of providing players with opportunities to compete and develop their skills in officially rated tournaments.</p>
+    <p>The successful conclusion of this first internationally rated championship marks an important milestone for chess in Minieh. Bringing together 57 participants reflects the growing interest in chess and the importance of providing players with opportunities to compete and develop their skills.</p>
 
     <p>Congratulations to all the winners and participants for their achievements, dedication, and sportsmanship throughout the championship.</p>
 
@@ -68,9 +66,57 @@ const FIANCHETTO_ARTICLES = [
 
     <p>We look forward to welcoming everyone to more exciting chess competitions and future tournaments!</p>
 
-    <p><strong>Photo Gallery:</strong> <a href="https://drive.google.com/drive/folders/1OqWmTMO2AuswYwGOZlFxGN5u5wkRJm3p" target="_blank">View the Championship Photo Gallery</a></p>
+    <hr>
+
+    <h2 dir="rtl">النسخة العربية</h2>
+
+    <p dir="rtl">اختُتمت بنجاح <strong>بطولة المنية الأولى المصنّفة دولياً في الشطرنج السريع</strong> بتاريخ 28 كانون الأول 2026، بمشاركة <strong>57 لاعباً ولاعبة</strong> من مختلف المناطق.</p>
+
+    <p dir="rtl">وجرت البطولة وسط أجواء تنافسية مميزة سادتها الروح الرياضية والحماس، مع تنظيم ممتاز وسلاسة في سير المنافسات.</p>
+
+    <h3 dir="rtl">الترتيب العام</h3>
+    <ul dir="rtl">
+      <li><strong>المركز الأول:</strong> أكرم خضر</li>
+      <li><strong>المركز الثاني:</strong> عمر فتفت</li>
+      <li><strong>المركز الثالث:</strong> محمد جواد كعفراني</li>
+    </ul>
+
+    <h3 dir="rtl">فئة الإناث</h3>
+    <ul dir="rtl">
+      <li><strong>المركز الأول:</strong> راما حسون</li>
+      <li><strong>المركز الثاني:</strong> قمر الأسعد</li>
+      <li><strong>المركز الثالث:</strong> تولاي جمال</li>
+    </ul>
+
+    <h3 dir="rtl">الجوائز الخاصة</h3>
+    <ul dir="rtl">
+      <li><strong>فئة فوق 50 عاماً:</strong> إلياس خوري</li>
+      <li><strong>أصغر مشارك:</strong> خالد زريقة (6 سنوات)</li>
+    </ul>
+
+    <h3 dir="rtl">الفئات العمرية</h3>
+    <ul dir="rtl">
+      <li><strong>تحت 16 عاماً:</strong> جيرمايا فارس</li>
+      <li><strong>تحت 14 عاماً:</strong> جايدن فارس</li>
+      <li><strong>تحت 12 عاماً:</strong> مجد كعفراني</li>
+      <li><strong>تحت 10 أعوام:</strong> جاد كعفراني</li>
+    </ul>
+
+    <h3 dir="rtl">احتفاء بالشطرنج وروح المجتمع</h3>
+    <p dir="rtl">يشكّل اختتام هذه البطولة الأولى المصنّفة دولياً محطة مهمة في مسيرة رياضة الشطرنج في المنية. فقد عكست مشاركة 57 لاعباً ولاعبة من مختلف المناطق تنامي الاهتمام بهذه الرياضة وأهمية توفير الفرص للاعبين للتنافس وتطوير مهاراتهم ضمن بطولات رسمية مصنّفة دولياً.</p>
+
+    <p dir="rtl">نبارك لجميع الفائزين والمشاركين إنجازاتهم وأداءهم المميز، ونثمّن الروح الرياضية التي تحلّوا بها طوال منافسات البطولة.</p>
+
+    <p dir="rtl">كما نتوجّه بالشكر الخاص إلى <strong>مركز RE MI</strong> على جهودهم القيّمة وتعاونهم في إنجاح هذا الحدث، وإلى كل من ساهم في تنظيم البطولة ودعمها.</p>
+
+    <p dir="rtl">نلتقي قريباً في المزيد من البطولات والمنافسات الشطرنجية القادمة! ❤️</p>
+
+    <hr>
+
+    <p><strong>Photo Gallery | معرض الصور:</strong> <a href="https://drive.google.com/drive/folders/1OqWmTMO2AuswYwGOZlFxGN5u5wkRJm3p" target="_blank">View All Championship Photos | مشاهدة جميع صور البطولة</a></p>
   `
 },
+
   {
   tag: 'Friendly Tournament',
   title: 'Miziara Youth Club Friendly Chess Tournament | Third Edition',
