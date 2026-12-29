@@ -33,7 +33,7 @@ const FIANCHETTO_ARTICLES = [
     <ul>
       <li><strong>1st Place:</strong> Akram Khodr</li>
       <li><strong>2nd Place:</strong> Omar Fattfat</li>
-      <li><strong>3rd Place:</strong> Mohammad Jawad Kaafrani</li>
+      <li><strong>3rd Place:</strong> Mohammad Jawad Kaafarani</li>
     </ul>
 
     <h3>Women's Category</h3>
@@ -56,8 +56,8 @@ const FIANCHETTO_ARTICLES = [
     <ul>
       <li><strong>Under 16:</strong> Jeremaya Fares</li>
       <li><strong>Under 14:</strong> Jayden Fares</li>
-      <li><strong>Under 12:</strong> Majd Kaafrani</li>
-      <li><strong>Under 10:</strong> Jad Kaafrani</li>
+      <li><strong>Under 12:</strong> Majd Kaafarani</li>
+      <li><strong>Under 10:</strong> Jad Kaafarani</li>
     </ul>
 
     <h3>Celebrating Chess and Community</h3>
@@ -81,7 +81,7 @@ const FIANCHETTO_ARTICLES = [
     <ul dir="rtl">
       <li><strong>المركز الأول:</strong> أكرم خضر</li>
       <li><strong>المركز الثاني:</strong> عمر فتفت</li>
-      <li><strong>المركز الثالث:</strong> محمد جواد كعفراني</li>
+      <li><strong>المركز الثالث:</strong> محمد جواد قعفراني</li>
     </ul>
 
     <h3 dir="rtl">فئة الإناث</h3>
@@ -104,8 +104,8 @@ const FIANCHETTO_ARTICLES = [
     <ul dir="rtl">
       <li><strong>تحت 16 عاماً:</strong> جيرمايا فارس</li>
       <li><strong>تحت 14 عاماً:</strong> جايدن فارس</li>
-      <li><strong>تحت 12 عاماً:</strong> مجد كعفراني</li>
-      <li><strong>تحت 10 أعوام:</strong> جاد كعفراني</li>
+      <li><strong>تحت 12 عاماً:</strong> مجد قعفراني</li>
+      <li><strong>تحت 10 أعوام:</strong> جاد قعفراني</li>
     </ul>
 
     <h3 dir="rtl">احتفاء بالشطرنج وروح المجتمع</h3>
