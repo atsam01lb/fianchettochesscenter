@@ -1,5 +1,77 @@
 const FIANCHETTO_ARTICLES = [
   {
+  tag: 'International Chess Championship',
+  title: 'First Internationally Rated Minieh Rapid Chess Championship | 2026',
+  slug: 'first-internationally-rated-minieh-rapid-chess-championship-2026',
+  date: 'December 28, 2026',
+  excerpt: 'The First Internationally Rated Minieh Rapid Chess Championship concluded successfully, bringing together 57 players from different regions in an exciting competition. The event celebrated outstanding performances across the overall, women’s, and age categories, highlighting the growing chess community and talent in Minieh.',
+  images: [
+    'article34-1.jpg',
+    'article34-2.jpg',
+    'article34-3.jpg',
+    'article34-4.jpg',
+    'article34-5.jpg',
+    'article34-6.jpg',
+    'article34-7.jpg',
+    'article34-8.jpg',
+    'article34-9.jpg',
+    'article34-10.jpg',
+    'article34-11.jpg',
+    'article34-12.jpg',
+    'article34-13.jpg',
+    'article34-14.jpg'
+  ],
+  body: `
+    <p>The <strong>First Internationally Rated Minieh Rapid Chess Championship</strong> concluded successfully on December 28, 2026, bringing together <strong>57 male and female players</strong> from various regions.</p>
+
+    <p>The championship took place in an atmosphere of outstanding competition, sportsmanship, and enthusiasm, supported by excellent organization and smooth tournament proceedings. Players of different ages and experience levels competed, making this event a memorable occasion for the local chess community.</p>
+
+    <h3>Overall Rankings</h3>
+
+    <ul>
+      <li><strong>1st Place:</strong> Akram Khodr</li>
+      <li><strong>2nd Place:</strong> Omar Fattfat</li>
+      <li><strong>3rd Place:</strong> Mohammad Jawad Kaafrani</li>
+    </ul>
+
+    <h3>Women's Category</h3>
+
+    <ul>
+      <li><strong>1st Place:</strong> Rama Hassoun</li>
+      <li><strong>2nd Place:</strong> Qamar Al Assaad</li>
+      <li><strong>3rd Place:</strong> Tolay Jamal</li>
+    </ul>
+
+    <h3>Special Awards</h3>
+
+    <ul>
+      <li><strong>Over 50 Category:</strong> Elias Khoury</li>
+      <li><strong>Youngest Participant:</strong> Khaled Zreika (6 years old)</li>
+    </ul>
+
+    <h3>Age Categories</h3>
+
+    <ul>
+      <li><strong>Under 16:</strong> Jeremaya Fares</li>
+      <li><strong>Under 14:</strong> Jayden Fares</li>
+      <li><strong>Under 12:</strong> Majd Kaafrani</li>
+      <li><strong>Under 10:</strong> Jad Kaafrani</li>
+    </ul>
+
+    <h3>Celebrating Chess and Community</h3>
+
+    <p>The successful conclusion of this first internationally rated championship marks an important milestone for chess in Minieh. Bringing together 57 participants from different regions reflects the growing interest in the game and the importance of providing players with opportunities to compete and develop their skills in officially rated tournaments.</p>
+
+    <p>Congratulations to all the winners and participants for their achievements, dedication, and sportsmanship throughout the championship.</p>
+
+    <p>Special thanks to <strong>RE MI Center</strong> for their valuable efforts and cooperation in making this event a success, as well as to everyone who contributed to organizing and supporting the championship.</p>
+
+    <p>We look forward to welcoming everyone to more exciting chess competitions and future tournaments!</p>
+
+    <p><strong>Photo Gallery:</strong> <a href="https://drive.google.com/drive/folders/1OqWmTMO2AuswYwGOZlFxGN5u5wkRJm3p" target="_blank">View the Championship Photo Gallery</a></p>
+  `
+},
+  {
   tag: 'Friendly Tournament',
   title: 'Miziara Youth Club Friendly Chess Tournament | Third Edition',
   slug: 'miziara-youth-club-friendly-chess-tournament-third-edition',
